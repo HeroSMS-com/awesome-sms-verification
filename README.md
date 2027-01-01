@@ -23,6 +23,7 @@ This section lists services that provide virtual phone numbers for SMS and OTP r
 - [HeroSMS](https://hero-sms.com/?utm_source=gh&utm_medium=new&utm_campaign=06072026&utm_content=guide) — Non-VoIP virtual numbers using physical SIM infrastructure, with coverage in 180+ countries, support for 700+ services, API access, webhook-based delivery, and auto refund on failed code delivery. Physical SIMs provide stable code reception and are not tied to your personal phone number.
 - [OnlineSim](https://onlinesim.io) — A virtual number service with API support, number rental options for extended use, and mixed inventory for SMS verification and repeat OTP workflows.
 - [SmsPool](https://smspool.net) — An SMS verification service with API access, support for multiple countries, and mixed inventory for general OTP reception and testing purposes.
+- [SV Number receive SMS API](https://sms-verification-number.com/en/api-sms-activate/) — Clients request a temporary number with `getNumber` and poll `getStatus` for the SMS code.
 - [TextVerified](https://www.textverified.com) — A phone verification service focused on account-based workflows, with documented pricing and support for US-based numbers and carrier-filtered SMS delivery.
 
 ## Guides & Documentation
